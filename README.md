@@ -1,2 +1,3 @@
-# family-vault-site
-Home page and privacy policy of Family Vault
+# Family Vault
+
+The home page and privacy policy of Family Vault, a private password manager for one family.
